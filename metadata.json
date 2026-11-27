@@ -1,0 +1,6 @@
+{
+  "name": "SB ID — Satria Business ID",
+  "description": "Centralized identity, product access governance, and account management platform for the Satria Business Co. ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
